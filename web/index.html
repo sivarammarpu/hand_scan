@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hand Scan AI</title>
+<meta name="description" content="Scan your hand, draw in the air and play rock paper scissors with your camera. Nothing leaves your device.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Hand Scan</h1><nav role="tablist" aria-label="What to do"><button role="tab" data-mode="scan" aria-selected="true">Scan</button><button role="tab" data-mode="draw" aria-selected="false">Air draw</button><button role="tab" data-mode="play" aria-selected="false">Rock paper scissors</button></nav></header>
+<main>
+  <section class="stage" id="stage">
+    <video id="video" playsinline muted></video><canvas id="ink"></canvas><canvas id="over"></canvas>
+    <div class="start" id="start"><p>Use your hand as the controller</p><button id="go" class="big">Start camera</button><button id="pick" class="link">Use a photo of a hand</button><input id="file" type="file" accept="image/*" hidden><small id="note" role="status">The camera picture stays on this device.</small></div>
+    <div class="say" id="say" role="status" hidden></div>
+    <div class="duel" id="duel" hidden><div><small>You</small><b id="you"></b></div><div class="count" id="count"></div><div><small>Computer</small><b id="me"></b></div></div>
+  </section>
+  <aside>
+    <div class="now"><b id="count5">0</b><span>fingers up</span></div>
+    <p class="gest" id="gest">No hand yet</p>
+    <div id="panel-scan"><h2>How to scan</h2><p>Hold an open hand inside the outline and keep still for two seconds.</p><div id="card" hidden><canvas id="print" width="900" height="1200" aria-label="Your hand card"></canvas><dl id="facts"></dl><button id="save">Save the card</button><button id="again" class="link">Scan again</button></div></div>
+    <div id="panel-draw" hidden><h2>How to draw</h2><p>Pinch your thumb and first finger to draw. Open them to lift the pen. Make a fist for a second to clear.</p><div class="pens" id="pens" role="group" aria-label="Pen colour"></div><button id="wipe">Clear</button> <button id="keep">Save drawing</button></div>
+    <div id="panel-play" hidden><h2>First to five</h2><p class="score"><b id="sy">0</b><span>you</span><b id="sm">0</b><span>computer</span></p><button id="round">Play a round</button><button id="zero" class="link">Start over</button></div>
+    <button id="stop" class="link" hidden>Stop the camera</button>
+  </aside>
+</main>
+<footer><span>Built by <a href="https://github.com/sivarammarpu" target="_blank" rel="noopener">Sivaram Marpu</a></span><span>For fun. It does not identify people or read palms.</span><a href="https://github.com/sivarammarpu/Hand-Scan-AI" target="_blank" rel="noopener">Source code</a></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
