@@ -23,7 +23,7 @@ Streamlit only serves the page. Everything else is in `web/`.
 
 ## Checks
 
-`node --test tests/` covers the finger counting, the guide and the game rules. Four sample photos from MediaPipe (victory, pointing, thumbs up, thumbs down) were all named correctly. That is a small check, not an accuracy figure.
+`node --test tests/hand.test.mjs` covers the finger counting, the guide and the game rules. Four sample photos from MediaPipe (victory, pointing, thumbs up, thumbs down) were all named correctly. That is a small check, not an accuracy figure.
 
 ## Run it
 
